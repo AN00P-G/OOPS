@@ -19,12 +19,6 @@ Attacks only target small services defined in this repository.
 uv sync --extra dev
 ```
 
-## Quick demo
-
-```bash
-uv run python src/demo.py
-```
-
 ## One-command experiment
 
 ```bash
